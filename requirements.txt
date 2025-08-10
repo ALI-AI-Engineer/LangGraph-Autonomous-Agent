@@ -1,0 +1,7 @@
+langgraph.graph 
+Ipython # To display the graph in Jupyter Notebook
+langchain # To use LangGraph with LangChain
+python-dotenv # To load environment variables from .env files
+langchain-groq # To use Groq as a language model provider
+langchain-google-community # To use Google Search as a tool in LangChain
+langsmith # for Observability and Tracing
